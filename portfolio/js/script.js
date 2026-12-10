@@ -287,10 +287,7 @@
  function (entries) {
  entries.forEach(function (entry) {
  if (entry.isIntersecting) {
- var delay = parseInt(entry.target.style.getPropertyValue("--reveal-delay"), 10) || 0;
- window.setTimeout(function () {
  entry.target.classList.add("is-visible");
- }, delay);
  observer.unobserve(entry.target);
  }
  });
