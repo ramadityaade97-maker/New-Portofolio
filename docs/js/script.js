@@ -271,7 +271,7 @@
  var index = siblings.indexOf(el);
  el.style.setProperty(
  "--reveal-delay",
- Math.min(index * 90, 360) + "ms"
+ Math.min(index * 110, 520) + "ms"
  );
  }
  });
@@ -287,14 +287,17 @@
  function (entries) {
  entries.forEach(function (entry) {
  if (entry.isIntersecting) {
+ var delay = parseInt(entry.target.style.getPropertyValue("--reveal-delay"), 10) || 0;
+ window.setTimeout(function () {
  entry.target.classList.add("is-visible");
+ }, delay);
  observer.unobserve(entry.target);
  }
  });
  },
  {
- threshold: 0.12,
- rootMargin: "0px 0px -8% 0px",
+ threshold: 0.14,
+ rootMargin: "0px 0px -10% 0px",
  }
  );
 
