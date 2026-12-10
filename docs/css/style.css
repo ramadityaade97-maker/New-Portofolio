@@ -490,10 +490,11 @@ button {
  min-height: 100dvh;
  display: flex;
  flex-direction: column;
- justify-content: flex-end;
- overflow: hidden;
+ justify-content: stretch;
+ overflow: clip;
  isolation: isolate;
- scroll-margin-top: var(--nav-h);
+ scroll-margin-top: 0;
+ padding-bottom: 0;
 }
 
 .hero__bg {
@@ -540,8 +541,13 @@ button {
 
 .hero__content {
  position: relative;
- padding-top: calc(var(--nav-h) + 2rem);
- padding-bottom: clamp(4.5rem, 9vh, 7.5rem);
+ width: 100%;
+ min-height: calc(100dvh - var(--nav-h));
+ display: flex;
+ flex-direction: column;
+ justify-content: flex-end;
+ padding-top: calc(var(--nav-h) + clamp(1rem, 2.5vh, 2rem));
+ padding-bottom: clamp(1.25rem, 3.5vh, 2.75rem);
 }
 
 .hero__eyebrow {
@@ -1991,11 +1997,13 @@ button {
  .section,
  .footer {
  min-height: 100svh;
+ min-height: 100dvh;
  }
 
  .hero__content {
- padding-top: calc(var(--nav-h) + 1.25rem);
- padding-bottom: 2rem;
+ min-height: 100dvh;
+ padding-top: calc(var(--nav-h) + 1rem);
+ padding-bottom: clamp(1.25rem, 3vh, 2rem);
  }
 
  .hero__eyebrow {
@@ -2197,8 +2205,9 @@ button {
 
 @media (max-width: 380px) {
  .hero__content {
- padding-top: calc(var(--nav-h) + 1rem);
- padding-bottom: 2rem;
+ min-height: 100svh;
+ padding-top: calc(var(--nav-h) + 0.9rem);
+ padding-bottom: 1.25rem;
  }
 
  .hero__title {
