@@ -934,10 +934,10 @@ button {
 }
 
 .about__photo-note {
- display: grid;
- grid-template-columns: auto 1fr auto;
+ display: flex;
  align-items: center;
- column-gap: 0.75rem;
+ justify-content: space-between;
+ gap: 1rem;
  margin-top: 1.1rem;
  padding: 0 0.2rem;
  width: min(100%, 460px);
@@ -952,15 +952,8 @@ button {
  z-index: 2;
 }
 
-.about__photo-note span:not(.about__photo-note-line) {
+.about__photo-note span {
  white-space: nowrap;
-}
-
-.about__photo-note-line {
- width: 100%;
- height: 1px;
- background-color: var(--color-line-strong);
- align-self: center;
 }
 
 /* Content */
@@ -2176,8 +2169,7 @@ button {
 
  .about__photo-note {
  width: 100%;
- grid-template-columns: auto minmax(14px, 1fr) auto;
- column-gap: 0.55rem;
+ gap: 0.75rem;
  font-size: 0.56rem;
  letter-spacing: 0.1em;
  margin-top: 0.85rem;
