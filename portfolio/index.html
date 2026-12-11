@@ -81,6 +81,7 @@
  <li class="nav__item"><a class="nav__link nav__link--cta" href="#contact">Contact</a></li>
  </ul>
  </div>
+ <div class="nav__progress" aria-hidden="true"><span class="nav__progress-bar" id="nav-progress-bar"></span></div>
  </nav>
  </header>
 
@@ -156,9 +157,13 @@
  <div class="about__photo-frame">
  <div class="about__photo-wrap">
  <img class="about__photo" src="assets/images/about-ade-ramaditya.jpeg" alt="Foto Ade Ramaditya" width="1000" height="1250" loading="lazy" decoding="async">
- <div class="about__photo-note" aria-hidden="true">
- <span>Indonesia</span>
- <span>Beyond the map</span>
+ <div class="about__photo-note field-note" aria-hidden="true">
+ <span class="field-note__pin">
+  <svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 21s-6-5.4-6-10a6 6 0 1 1 12 0c0 4.6-6 10-6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+  Bali, Indonesia
+ </span>
+ <span class="field-note__coords">8.3405° S · 115.0920° E</span>
+ <span class="field-note__line">"MUDA BERKELANA, TUA BERCERITA, MATI MASUK SURGA"</span>
  </div>
               </div>
  <div class="about__photo-tag">
@@ -216,6 +221,21 @@
  </div>
  </section>
 
+ <!-- ==================== PHOTO DIVIDER ==================== -->
+ <div class="photo-divider" aria-label="Transisi: Somewhere in Bali">
+  <div class="photo-divider__media" aria-hidden="true">
+   <img src="assets/images/journey-hills.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
+  </div>
+  <div class="photo-divider__inner container">
+   <p class="photo-divider__label">
+    <span class="photo-divider__line" aria-hidden="true"></span>
+    <span class="photo-divider__text">Somewhere in Bali</span>
+    <span class="photo-divider__line" aria-hidden="true"></span>
+   </p>
+   <p class="photo-divider__note">catatan lapangan: <span>naik pelan-pelan, pulang bawa cerita.</span></p>
+  </div>
+ </div>
+
  <!-- ==================== JOURNEY ==================== -->
  <section class="section section--journey" id="journey" aria-labelledby="journey-heading">
  <div class="container">
@@ -232,58 +252,134 @@
  </div>
  <p class="section__intro reveal">
  Setiap tempat menyimpan cerita. Dari puncak gunung hingga sudut tersembunyi,
- inilah kumpulan perjalanan yang membentuk cara saya melihat dunia.
+ inilah travel log kecil yang membentuk cara saya melihat dunia.
  </p>
  </div>
 
- <div class="journey__grid">
- <figure class="journey__card journey__card--tall reveal">
- <div class="journey__media">
+ <div class="journey__filters reveal" role="group" aria-label="Filter perjalanan">
+ <button class="journey__filter is-active" type="button" data-filter="all">
+ <span class="journey__filter-dot" aria-hidden="true"></span>All Trips
+ </button>
+ <button class="journey__filter" type="button" data-filter="waterfall">
+ <span class="journey__filter-dot" aria-hidden="true"></span>Waterfall
+ </button>
+ <button class="journey__filter" type="button" data-filter="beach">
+ <span class="journey__filter-dot" aria-hidden="true"></span>Beach
+ </button>
+ </div>
+
+ <div class="journey__timeline" aria-label="Travel log">
+ <article class="journey-item reveal" data-category="waterfall">
+ <div class="journey-item__marker" aria-hidden="true">
+ <span class="journey-item__dot"></span>
+ <span class="journey-item__line"></span>
+ </div>
+ <div class="journey-item__meta">
+ <span class="journey-item__date">2025</span>
+ <span class="journey-item__type">Nature Retreat</span>
+ </div>
+ <div class="journey-item__card">
+ <a class="journey-item__media" href="assets/images/journey-uma-anyar-waterfall.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto Uma Anyar Waterfall">
  <img src="assets/images/journey-uma-anyar-waterfall.jpeg" alt="Air Terjun Uma Anyar di kawasan hijau Kemenuh" width="1200" height="1800" loading="lazy" decoding="async">
+ <span class="journey-item__media-badge">Waterfall</span>
+ </a>
+ <div class="journey-item__body">
+ <p class="journey-item__location">
+ <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-6-5.4-6-10a6 6 0 1 1 12 0c0 4.6-6 10-6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+ Kemenuh, Gianyar, Bali
+ </p>
+ <h3 class="journey-item__title">Uma Anyar Waterfall</h3>
+ <p class="journey-item__desc">Aliran air yang menyegarkan di antara pepohonan rindang Kemenuh. Tempat sederhana yang menghadirkan rasa damai dan semangat untuk terus menjelajah.</p>
+ <p class="journey-item__note"><span class="journey-item__note-label">Catatan:</span> Suara air & udara sejuknya jadi reset button terbaik.</p>
+ <p class="journey-item__coords" aria-label="Koordinat"><span aria-hidden="true">◎</span> 8.4985° S, 115.2862° E</p>
  </div>
- <figcaption class="journey__caption">
- <span class="journey__category">Nature Retreat</span>
- <h3 class="journey__name">Uma Anyar Waterfall</h3>
- <p class="journey__location">Kemenuh, Gianyar, Bali</p>
- <p class="journey__desc">Aliran air yang menyegarkan di antara pepohonan rindang Kemenuh. Tempat sederhana yang menghadirkan rasa damai dan semangat untuk terus menjelajah.</p>
- </figcaption>
- </figure>
+ </div>
+ </article>
 
- <figure class="journey__card reveal">
- <div class="journey__media">
+ <article class="journey-item reveal" data-category="beach">
+ <div class="journey-item__marker" aria-hidden="true">
+ <span class="journey-item__dot"></span>
+ <span class="journey-item__line"></span>
+ </div>
+ <div class="journey-item__meta">
+ <span class="journey-item__date">2025</span>
+ <span class="journey-item__type">Coastal Discovery</span>
+ </div>
+ <div class="journey-item__card">
+ <a class="journey-item__media" href="assets/images/journey-nunggalan-beach.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto Nunggalan Beach">
  <img src="assets/images/journey-nunggalan-beach.jpeg" alt="Pantai Nunggalan dengan pasir putih dan laut biru" width="1200" height="799" loading="lazy" decoding="async">
+ <span class="journey-item__media-badge">Beach</span>
+ <span class="journey-item__fav" aria-label="Favorite trip">
+ <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.8 2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.87 6.1 21.98l1.13-6.58L2.45 10.74l6.6-.96L12 3.8Z"/></svg>
+ Favorite
+ </span>
+ </a>
+ <div class="journey-item__body">
+ <p class="journey-item__location">
+ <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-6-5.4-6-10a6 6 0 1 1 12 0c0 4.6-6 10-6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+ Uluwatu, Bali
+ </p>
+ <h3 class="journey-item__title">Nunggalan Beach</h3>
+ <p class="journey-item__desc">Pantai terpencil di balik tebing Uluwatu dengan hamparan pasir putih dan laut biru yang luas. Perjalanan turun ke sana terasa sepadan dengan keindahannya yang masih alami.</p>
+ <p class="journey-item__note"><span class="journey-item__note-label">Catatan:</span> Turun tebingnya lumayan, tapi view-nya worth it banget.</p>
+ <p class="journey-item__coords" aria-label="Koordinat"><span aria-hidden="true">◎</span> 8.8428° S, 115.1016° E</p>
  </div>
- <figcaption class="journey__caption">
- <span class="journey__category">Coastal Discovery</span>
- <h3 class="journey__name">Nunggalan Beach</h3>
- <p class="journey__location">Uluwatu, Bali</p>
- <p class="journey__desc">Pantai terpencil di balik tebing Uluwatu dengan hamparan pasir putih dan laut biru yang luas. Perjalanan turun ke sana terasa sepadan dengan keindahannya yang masih alami.</p>
- </figcaption>
- </figure>
+ </div>
+ </article>
 
- <figure class="journey__card reveal">
- <div class="journey__media">
+ <article class="journey-item reveal" data-category="waterfall">
+ <div class="journey-item__marker" aria-hidden="true">
+ <span class="journey-item__dot"></span>
+ <span class="journey-item__line"></span>
+ </div>
+ <div class="journey-item__meta">
+ <span class="journey-item__date">2024</span>
+ <span class="journey-item__type">Hidden Gem</span>
+ </div>
+ <div class="journey-item__card">
+ <a class="journey-item__media" href="assets/images/journey-uma-jero-waterfall.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto Uma Jero Waterfall">
  <img src="assets/images/journey-uma-jero-waterfall.jpeg" alt="Air Terjun Uma Jero dengan suasana alam yang tenang" width="1200" height="801" loading="lazy" decoding="async">
+ <span class="journey-item__media-badge">Waterfall</span>
+ </a>
+ <div class="journey-item__body">
+ <p class="journey-item__location">
+ <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-6-5.4-6-10a6 6 0 1 1 12 0c0 4.6-6 10-6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+ Kemenuh, Gianyar, Bali
+ </p>
+ <h3 class="journey-item__title">Uma Jero Waterfall</h3>
+ <p class="journey-item__desc">Air terjun yang tenang dengan nuansa hijau di sekitarnya. Tempat yang pas untuk melepas penat sambil merasakan sisi alami Bali yang lebih sunyi.</p>
+ <p class="journey-item__note"><span class="journey-item__note-label">Catatan:</span> Hidden gem yang masih sepi, cocok buat slow down.</p>
+ <p class="journey-item__coords" aria-label="Koordinat"><span aria-hidden="true">◎</span> 8.4961° S, 115.2894° E</p>
  </div>
- <figcaption class="journey__caption">
- <span class="journey__category">Hidden Gem</span>
- <h3 class="journey__name">Uma Jero Waterfall</h3>
- <p class="journey__location">Kemenuh, Gianyar, Bali</p>
- <p class="journey__desc">Air terjun yang tenang dengan nuansa hijau di sekitarnya. Tempat yang pas untuk melepas penat sambil merasakan sisi alami Bali yang lebih sunyi.</p>
- </figcaption>
- </figure>
+ </div>
+ </article>
 
- <figure class="journey__card journey__card--wide reveal">
- <div class="journey__media">
- <img src="assets/images/journey-pelisan-waterfall.jpeg" alt="Air Terjun Pelisan dikelilingi pepohonan hijau" width="1600" height="953" loading="lazy" decoding="async">
+ <article class="journey-item reveal" data-category="waterfall">
+ <div class="journey-item__marker" aria-hidden="true">
+ <span class="journey-item__dot"></span>
+ <span class="journey-item__line"></span>
  </div>
- <figcaption class="journey__caption">
- <span class="journey__category">Waterfall Escape</span>
- <h3 class="journey__name">Pelisan Waterfall</h3>
- <p class="journey__location">Bangli, Bali</p>
- <p class="journey__desc">Air terjun tersembunyi di tengah rimbunnya alam Bali. Suara gemericik air dan udara sejuknya memberi ruang untuk berhenti sejenak dan menikmati ketenangan.</p>
- </figcaption>
- </figure>
+ <div class="journey-item__meta">
+ <span class="journey-item__date">2024</span>
+ <span class="journey-item__type">Waterfall Escape</span>
+ </div>
+ <div class="journey-item__card">
+ <a class="journey-item__media" href="assets/images/journey-pelisan-waterfall.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat foto Pelisan Waterfall">
+ <img src="assets/images/journey-pelisan-waterfall.jpeg" alt="Air Terjun Pelisan dikelilingi pepohonan hijau" width="1600" height="953" loading="lazy" decoding="async">
+ <span class="journey-item__media-badge">Waterfall</span>
+ </a>
+ <div class="journey-item__body">
+ <p class="journey-item__location">
+ <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-6-5.4-6-10a6 6 0 1 1 12 0c0 4.6-6 10-6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+ Bangli, Bali
+ </p>
+ <h3 class="journey-item__title">Pelisan Waterfall</h3>
+ <p class="journey-item__desc">Air terjun tersembunyi di tengah rimbunnya alam Bali. Suara gemericik air dan udara sejuknya memberi ruang untuk berhenti sejenak dan menikmati ketenangan.</p>
+ <p class="journey-item__note"><span class="journey-item__note-label">Catatan:</span> Tempat paling tenang untuk refleksi setelah perjalanan panjang.</p>
+ <p class="journey-item__coords" aria-label="Koordinat"><span aria-hidden="true">◎</span> 8.3007° S, 115.3525° E</p>
+ </div>
+ </div>
+ </article>
  </div>
 
  <div class="journey__footer reveal">
@@ -443,7 +539,7 @@
  </div>
 
     <div class="projects__grid">
- <article class="project reveal">
+ <article class="project reveal" data-project="ina-buket">
  <a class="project__media" href="https://ina-buket-production.up.railway.app/" target="_blank" rel="noopener noreferrer" aria-label="Buka live demo proyek INA BUKET Flower Atelier">
  <img src="assets/images/project-ina-buket-1.jpg" alt="Tampilan website INA BUKET Flower Atelier Bali" width="1200" height="800" loading="lazy" decoding="async">
  <span class="project__media-index">01</span>
@@ -460,6 +556,10 @@
  <p class="project__desc">
  Website katalog dan pemesanan buket bunga untuk Ina Buket di Bali. Menampilkan koleksi produk, galeri, testimoni, serta alur pemesanan yang memudahkan pelanggan memilih buket sesuai momen.
  </p>
+ <div class="project__case">
+ <p class="project__case-label">Problem &rarr; Solution</p>
+ <p class="project__case-text">Katalog & pemesanan sebelumnya kurang rapi &rarr; dibuat landing katalog yang memudahkan pelanggan memilih dan order buket sesuai momen.</p>
+ </div>
  <ul class="project__tags" aria-label="Teknologi yang digunakan">
  <li class="tag">HTML</li>
  <li class="tag">CSS</li>
@@ -472,11 +572,14 @@
  <a class="project__link project__link--muted" href="https://github.com/ramadityaade97-maker/INA-BUKET" target="_blank" rel="noopener noreferrer">Source Code
  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 8-4 4 4 4M15 8l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
  </a>
+ <button class="project__link project__link--detail" type="button" data-project-open="ina-buket">Case Study
+ <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9h12M6 12h12M6 15h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+ </button>
  </div>
  </div>
  </article>
 
- <article class="project reveal">
+ <article class="project reveal" data-project="pengembangan-sdm">
  <a class="project__media" href="https://ramadityaade97-maker.github.io/pengembangan-sdm/?v=3" target="_blank" rel="noopener noreferrer" aria-label="Buka live demo proyek Pengembangan SDM">
  <img src="assets/images/project-pengembangan-sdm.png" alt="Tampilan website Divisi Pengembangan SDM Denpasar Institute" width="1200" height="800" loading="lazy" decoding="async">
  <span class="project__media-index">02</span>
@@ -493,6 +596,10 @@
  <p class="project__desc">
  Website profil dan informasi program Divisi Pengembangan SDM Denpasar Institute. Menyajikan layanan pelatihan, diklat, asesmen kompetensi, dan pengembangan karier dalam tampilan yang terstruktur dan informatif.
  </p>
+ <div class="project__case">
+ <p class="project__case-label">Problem &rarr; Solution</p>
+ <p class="project__case-text">Informasi layanan SDM tersebar & sulit dipahami &rarr; disusun jadi website profil yang terstruktur, informatif, dan mudah diakses.</p>
+ </div>
  <ul class="project__tags" aria-label="Teknologi yang digunakan">
  <li class="tag">HTML</li>
  <li class="tag">CSS</li>
@@ -505,11 +612,14 @@
  <a class="project__link project__link--muted" href="https://github.com/ramadityaade97-maker/pengembangan-sdm" target="_blank" rel="noopener noreferrer">Source Code
  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 8-4 4 4 4M15 8l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
  </a>
+ <button class="project__link project__link--detail" type="button" data-project-open="pengembangan-sdm">Case Study
+ <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9h12M6 12h12M6 15h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+ </button>
  </div>
  </div>
  </article>
 
- <article class="project reveal">
+ <article class="project reveal" data-project="web-presentasi">
  <a class="project__media" href="https://ramadityaade97-maker.github.io/web-presentasi/" target="_blank" rel="noopener noreferrer" aria-label="Buka live demo proyek Web Presentasi PKL">
  <img src="assets/images/project-web-presentasi.png" alt="Tampilan website Web Presentasi PKL PT Indo Apps Solusindo" width="1200" height="800" loading="lazy" decoding="async">
  <span class="project__media-index">03</span>
@@ -526,6 +636,10 @@
  <p class="project__desc">
  Website presentasi interaktif untuk laporan PKL di PT Indo Apps Solusindo. Berisi profil perusahaan, proyek, dokumentasi tugas, dan materi presentasi yang disusun rapi dalam tampilan web yang mudah dijelajahi.
  </p>
+ <div class="project__case">
+ <p class="project__case-label">Problem &rarr; Solution</p>
+ <p class="project__case-text">Materi presentasi PKL perlu tampil rapi & interaktif &rarr; dibuat web presentasi yang mudah dinavigasi untuk menyampaikan proses dan hasil kerja.</p>
+ </div>
  <ul class="project__tags" aria-label="Teknologi yang digunakan">
  <li class="tag">HTML</li>
  <li class="tag">CSS</li>
@@ -538,6 +652,9 @@
  <a class="project__link project__link--muted" href="https://github.com/ramadityaade97-maker/web-presentasi" target="_blank" rel="noopener noreferrer">Source Code
  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 8-4 4 4 4M15 8l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
  </a>
+ <button class="project__link project__link--detail" type="button" data-project-open="web-presentasi">Case Study
+ <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9h12M6 12h12M6 15h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+ </button>
  </div>
  </div>
  </article>
@@ -551,6 +668,21 @@
  </div>
  </div>
  </section>
+
+ <!-- ==================== PHOTO DIVIDER ==================== -->
+ <div class="photo-divider photo-divider--stars" aria-label="Transisi: Under the same sky">
+  <div class="photo-divider__media" aria-hidden="true">
+   <img src="assets/images/journey-stars.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
+  </div>
+  <div class="photo-divider__inner container">
+   <p class="photo-divider__label">
+    <span class="photo-divider__line" aria-hidden="true"></span>
+    <span class="photo-divider__text">Under the same sky</span>
+    <span class="photo-divider__line" aria-hidden="true"></span>
+   </p>
+   <p class="photo-divider__note">catatan lapangan: <span>ide terbaik sering datang setelah jalan jauh.</span></p>
+  </div>
+ </div>
 
  <!-- ==================== CONTACT ==================== -->
  <section class="section section--contact" id="contact" aria-labelledby="contact-heading">
@@ -633,6 +765,75 @@
  </div>
  </section>
 
+
+ <!-- ==================== PROJECT MODAL ==================== -->
+ <div class="project-modal" id="project-modal" aria-hidden="true">
+  <div class="project-modal__backdrop" data-project-close></div>
+  <div class="project-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+   <button class="project-modal__close" type="button" data-project-close aria-label="Tutup detail proyek">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+   </button>
+   <div class="project-modal__media">
+    <img class="project-modal__image" id="project-modal-image" src="" alt="" width="1200" height="800">
+   </div>
+   <div class="project-modal__body">
+    <p class="eyebrow project-modal__eyebrow"><span class="eyebrow__index" id="project-modal-index">01 /</span><span class="eyebrow__text">Case Study</span></p>
+    <p class="project-modal__meta" id="project-modal-meta"></p>
+    <h3 class="project-modal__title" id="project-modal-title"></h3>
+    <p class="project-modal__desc" id="project-modal-desc"></p>
+    <div class="project-modal__grid">
+     <div class="project-modal__block">
+      <p class="project-modal__label">Problem</p>
+      <p class="project-modal__text" id="project-modal-problem"></p>
+     </div>
+     <div class="project-modal__block">
+      <p class="project-modal__label">Solution</p>
+      <p class="project-modal__text" id="project-modal-solution"></p>
+     </div>
+     <div class="project-modal__block">
+      <p class="project-modal__label">Result / Impact</p>
+      <p class="project-modal__text" id="project-modal-result"></p>
+     </div>
+    </div>
+    <ul class="project-modal__tags" id="project-modal-tags" aria-label="Teknologi"></ul>
+    <div class="project-modal__actions">
+     <a class="btn btn--primary" id="project-modal-live" href="#" target="_blank" rel="noopener noreferrer"><span>Live Demo</span><svg class="btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+     <a class="btn btn--ghost" id="project-modal-source" href="#" target="_blank" rel="noopener noreferrer"><span>Source Code</span><svg class="btn__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 8-4 4 4 4M15 8l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <!-- ==================== JOURNEY LIGHTBOX ==================== -->
+ <div class="lightbox" id="journey-lightbox" aria-hidden="true">
+  <div class="lightbox__backdrop" data-lightbox-close></div>
+  <div class="lightbox__dialog" role="dialog" aria-modal="true" aria-label="Foto perjalanan">
+   <button class="lightbox__close" type="button" data-lightbox-close aria-label="Tutup foto">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+   </button>
+   <button class="lightbox__nav lightbox__nav--prev" type="button" id="lightbox-prev" aria-label="Foto sebelumnya">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 6l-6 6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   </button>
+   <figure class="lightbox__figure">
+    <img class="lightbox__image" id="lightbox-image" src="" alt="" width="1600" height="1000">
+   </figure>
+   <button class="lightbox__nav lightbox__nav--next" type="button" id="lightbox-next" aria-label="Foto berikutnya">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m10 6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   </button>
+   <div class="lightbox__meta">
+    <p class="lightbox__counter" id="lightbox-counter"></p>
+    <p class="lightbox__type" id="lightbox-type"></p>
+    <h3 class="lightbox__title" id="lightbox-title"></h3>
+    <p class="lightbox__location" id="lightbox-location">
+     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-6-5.4-6-10a6 6 0 1 1 12 0c0 4.6-6 10-6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+     <span id="lightbox-location-text"></span>
+    </p>
+    <p class="lightbox__desc" id="lightbox-desc"></p>
+    <p class="lightbox__note"><span class="lightbox__note-label">Catatan lapangan: </span><span id="lightbox-note"></span></p>
+    <p class="lightbox__coords" id="lightbox-coords"></p>
+   </div>
+  </div>
+ </div>
  </main>
 
  <!-- ==================== FOOTER ==================== -->
