@@ -2173,6 +2173,10 @@ button {
  padding: 0.25rem 0.5rem 0.25rem 0.65rem;
  }
 
+ .hero__content {
+ padding-top: calc(var(--nav-h) + 0.35rem);
+ }
+
  /* Mobile navigation */
  .nav__toggle {
  display: inline-flex;
@@ -2386,7 +2390,7 @@ button {
 
  .hero__content {
  min-height: 100dvh;
- padding-top: calc(var(--nav-h) + 1rem);
+ padding-top: calc(var(--nav-h) + 0.2rem);
  padding-bottom: clamp(1.25rem, 3vh, 2rem);
  }
 
