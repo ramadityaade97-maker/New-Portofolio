@@ -375,7 +375,7 @@
   var wheelActive = false;
   var wheelTimer = 0;
   var anchorAnimId = 0;
-  var ease = 0.085;
+  var ease = 0.065; // smaller = more delay/smoother feel
 
   function clamp(v, min, max) { return v < min ? min : v > max ? max : v; }
   function updateMax() { maxScroll = Math.max(0, root.scrollHeight - window.innerHeight); }
@@ -430,7 +430,7 @@
    updateMax();
    wheelActive = true;
    clearTimeout(wheelTimer);
-   wheelTimer = setTimeout(stopWheelMode, 160);
+   wheelTimer = setTimeout(stopWheelMode, 180);
    current = window.scrollY;
    if (!running) targetY = current;
    var delta = e.deltaY;
@@ -456,7 +456,7 @@
    var dist = top - startY;
    var duration = Math.min(1100, Math.max(650, Math.abs(dist) * 0.45));
    var startTime = null;
-   var delay = 90;
+   var delay = 140; // slight delay before motion starts
    wheelActive = false;
    if (rafId) { cancelAnimationFrame(rafId); rafId = 0; running = false; }
    if (anchorAnimId) { cancelAnimationFrame(anchorAnimId); anchorAnimId = 0; }
